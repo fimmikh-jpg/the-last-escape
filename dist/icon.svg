@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="The Last Escape Icon">
+  <rect width="512" height="512" fill="#090b10"/>
+  <circle cx="256" cy="256" r="204" fill="#141824" stroke="#93b4d4" stroke-width="10"/>
+  <!-- Candle glow -->
+  <ellipse cx="256" cy="200" rx="86" ry="96" fill="#e6a94b" opacity="0.22"/>
+  <!-- Flame -->
+  <path d="M256 112 C292 162 308 198 308 232 C308 264 285 288 256 288 C227 288 204 264 204 232 C204 198 220 162 256 112Z" fill="#e6a94b"/>
+  <path d="M256 156 C276 186 284 208 284 230 C284 249 271 264 256 264 C241 264 228 249 228 230 C228 208 236 186 256 156Z" fill="#fff2cc"/>
+  <!-- Candle wax body -->
+  <rect x="212" y="276" width="88" height="122" rx="10" fill="#d9a85e"/>
+  <path d="M212 284 Q224 310 236 284 Q248 320 264 288 Q280 308 300 284 L300 276 L212 276Z" fill="#9b2226"/>
+  <!-- Ornate gothic key -->
+  <circle cx="256" cy="224" r="46" fill="none" stroke="#ece9e2" stroke-width="16"/>
+  <circle cx="256" cy="224" r="14" fill="#090b10"/>
+  <rect x="246" y="268" width="20" height="118" rx="4" fill="#ece9e2"/>
+  <rect x="266" y="330" width="32" height="16" rx="3" fill="#ece9e2"/>
+  <rect x="266" y="356" width="22" height="16" rx="3" fill="#ece9e2"/>
+</svg>

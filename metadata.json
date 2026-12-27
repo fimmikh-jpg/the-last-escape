@@ -1,0 +1,6 @@
+{
+  "name": "The Last Escape",
+  "description": "An offline 3D haunted mansion horror-survival game that teaches the complete 100-topic C++ curriculum across 8 chapters, 500 quiz questions, 7 candle lifelines, and a final escape examination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

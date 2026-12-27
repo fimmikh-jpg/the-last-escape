@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #090b10;
+  --color-charcoal: #12151e;
+  --color-slate-panel: #191d28;
+  --color-blood: #9b2226;
+  --color-blood-bright: #c12f35;
+  --color-moonlight: #93b4d4;
+  --color-candle: #e6a94b;
+  --color-parchment: #ece9e2;
+  --color-ash: #969ba6;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: #090b10;
+  color: #ece9e2;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle gothic scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d1017;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b3242;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f485e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes flicker-subtle {
+  0%, 100% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+  50% {
+    opacity: 0.88;
+    transform: scaleY(0.95);
+  }
+}
+
+.candle-flame-anim {
+  animation: flicker-subtle 1.9s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes quiz-shake {
+  0%, 100% { transform: translateX(0); }
+  15%, 55% { transform: translateX(-7px); }
+  35%, 75% { transform: translateX(7px); }
+}
+
+.quiz-shake-anim {
+  animation: quiz-shake 0.36s ease-in-out;
+}
+
+/* Urdu RTL support */
+.dir-rtl {
+  direction: rtl;
+  text-align: right;
+  font-family: "Noto Nastaliq Urdu", "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.95;
+}
+
+/* Print certificate styling */
+@media print {
+  body {
+    background: #090b10 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
