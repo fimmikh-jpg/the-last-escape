@@ -47,28 +47,36 @@ export interface SoundEffectMeta {
   bus: AudioBus;
 }
 
+const BASE_URL =
+  typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL
+    ? import.meta.env.BASE_URL
+    : '/';
+
+const audioUrl = (fileName: string): string =>
+  `${BASE_URL.replace(/\/?$/, '/')}audio/${fileName.replace(/^\/+/, '')}`;
+
 const AUDIO_FILES: Record<SoundEffectId, string> = {
-  bgm: '/audio/background-horror.mp3',
-  ghost_appear: '/audio/ghost-appearance.mp3',
-  ghost_move: '/audio/ghost-movement.mp3',
-  ghost_attack: '/audio/ghost-attack.mp3',
-  ghost_vanish: '/audio/ghost-disappear.mp3',
-  twinkle: '/audio/creepy-twinkle.mp3',
-  creak: '/audio/wood-creak.mp3',
-  door_open: '/audio/door-open.mp3',
-  door_close: '/audio/door-close.mp3',
-  door_lock: '/audio/door-lock.mp3',
-  wind: '/audio/wind.mp3',
-  rain: '/audio/rain.mp3',
-  thunder: '/audio/thunder.mp3',
-  heartbeat: '/audio/heartbeat.mp3',
-  wrong: '/audio/wrong-answer.mp3',
-  correct: '/audio/correct-answer.mp3',
-  candle_out: '/audio/candle-out.mp3',
-  key: '/audio/key-collect.mp3',
-  gate_open: '/audio/gate-open.mp3',
-  footsteps: '/audio/footsteps.mp3',
-  victory: '/audio/victory.mp3',
+  bgm: audioUrl('background-horror.mp3'),
+  ghost_appear: audioUrl('ghost-appearance.mp3'),
+  ghost_move: audioUrl('ghost-movement.mp3'),
+  ghost_attack: audioUrl('ghost-attack.mp3'),
+  ghost_vanish: audioUrl('ghost-disappear.mp3'),
+  twinkle: audioUrl('creepy-twinkle.mp3'),
+  creak: audioUrl('wood-creak.mp3'),
+  door_open: audioUrl('door-open.mp3'),
+  door_close: audioUrl('door-close.mp3'),
+  door_lock: audioUrl('door-lock.mp3'),
+  wind: audioUrl('wind.mp3'),
+  rain: audioUrl('rain.mp3'),
+  thunder: audioUrl('thunder.mp3'),
+  heartbeat: audioUrl('heartbeat.mp3'),
+  wrong: audioUrl('wrong-answer.mp3'),
+  correct: audioUrl('correct-answer.mp3'),
+  candle_out: audioUrl('candle-out.mp3'),
+  key: audioUrl('key-collect.mp3'),
+  gate_open: audioUrl('gate-open.mp3'),
+  footsteps: audioUrl('footsteps.mp3'),
+  victory: audioUrl('victory.mp3'),
 };
 
 export const SOUND_EFFECT_LIST: SoundEffectMeta[] = [
